@@ -103,11 +103,79 @@ time = np.array([1,2,3,4])
 # np.log()	Natural logarithm
 # np.exp()	Exponential
 
-print(np.sqrt(time))
+# print(np.sqrt(time))
+
+
+# shape 
+
+matrix  = np.array([10, 20, 30, 40, 50, 60])
+
+# print(matrix.shape) # shape the or count then element 
+# print(matrix.reshape(2,3))  # reshape a array for convert 1d into 2d 
+
+data  = np.arange(12)
+# print(data.reshape(3,-1))
+
+arr = np.array([[1,2,3,4],[1,2,3,4]])
+
+# print(arr.flatten()) # convert 2d into 1 d arr
+# print(arr.ravel()) # convert 2d into 1 d arr
+
+#  flatten() and ravel() -> difference 
+# Feature	flatten()	    ravel()
+# Output	1D	1D
+# Copy	    Always copy 	View if possible
+# Memory	New memory	    May share memory
+
+
+# ------------------------------------------------------------------------
+
+# =======================>> Basic aggregation ==========  >>
+
+sales = np.array([100, 200, 150, 300, 250])
+
+# print(np.sum(sales))     # 1000  // add all value 
+# print(np.mean(sales))    # 200.0  // average
+# print(np.median(sales))  # 200.0 //  middle value
+# print(np.min(sales))     # 100  // max value 
+# print(np.max(sales))     # 300  // min value 
+
+# -------------------------------------------------------------------------
+
+
+# =========================== NumPy Random & Probability ===================
+
+rng = np.random.default_rng()
+# print(rng.random())
+# print(rng.random(5))
+
+ages = rng.integers(18, 60, size=10) # random 1 d with range  value 
+data = rng.integers(1, 100, size=(3, 4)) # random 2d with range
+
+# print(ages)
+
+# - 18 → Minimum inclusive।
+# - 60 → Maximum exclusive।
+# - size=10 → 10 number generate 
 
 
 
+# Random seed =====>
 
+ran = np.random.default_rng(30)
+print(ran.integers(1,100, size=5))
+
+users = np.array([
+    "user1", "user2", "user3", "user4", "user5",
+    "user6", "user7", "user8", "user9", "user10"
+])
+
+rang = np.random.default_rng(42)
+selector = rang.choice(users,size=5,replace=False)
+print(selector)
+# - choice() → Randomly select 
+# - size=5 → 5 user।
+# - replace=False → same user again dont select   -> if true its come repeated 
 
 
 
