@@ -171,7 +171,7 @@ users = np.array([
 ])
 
 rang = np.random.default_rng(42)
-selector = rang.choice(users,size=5,replace=False)
+selector = rang.choice(users,size=5,replace=False )
 print(selector)
 # - choice() → Randomly select 
 # - size=5 → 5 user।
