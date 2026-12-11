@@ -45,10 +45,10 @@ def main() -> None:
     x = np.array([1,2,3,4,5])
     y = np.array([1,2,3,4,5])
 
-    print("Addition:", x + y)
-    print("Subtraction:", x - y)
-    print("Multiplication:", x * y)
-    print("Division:", x / y)
+    # print("Addition:", x + y)
+    # print("Subtraction:", x - y)
+    # print("Multiplication:", x * y)
+    # print("Division:", x / y)
 
 
 
@@ -62,3 +62,12 @@ def main() -> None:
     # --> Everyday minimum 1 hr problem solving 
         # Problem solving( small to small level using c/ c++ / python) 
         # learn oop (python / c++ )
+
+
+
+
+# shape --------->
+
+matrix  = np.array([10, 20, 30, 40, 50, 60])
+
+print(matrix.shape)

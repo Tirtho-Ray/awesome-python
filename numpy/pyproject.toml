@@ -13,8 +13,8 @@ dependencies = [
 
 [project.scripts]
 numpy-learning = "numpy_learning:main"
-shape= "numpy_learning.shape:main"
-pratice
+shape = "numpy_learning.shape:main"
+practice = "numpy_learning.practice:main"
 
 
 [build-system]
