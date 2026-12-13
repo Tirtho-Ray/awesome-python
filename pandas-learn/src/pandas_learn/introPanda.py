@@ -187,6 +187,14 @@ data_type_every_column = df.dtypes
 # print(data_type_every_column)
 
 
+# ===>   ++++++++++++++++++++++++++++++++++++++ Next phase ++++++++++++++++++++++++++++++
+
+
+
+
+
+
+
 
 
 

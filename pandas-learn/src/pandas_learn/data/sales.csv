@@ -1,0 +1,6 @@
+order_id,customer,product,price,quantity,city
+101,Rahim,Laptop,60000,1,Dhaka
+102,Karim,Mouse,800,2,Delhi
+103,John,Keyboard,1500,1,Mumbai
+104,Alex,Monitor,12000,2,Dhaka
+105,David,Laptop,60000,1,Kolkata
