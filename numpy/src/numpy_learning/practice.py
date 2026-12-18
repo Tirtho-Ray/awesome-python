@@ -163,7 +163,7 @@ data = rng.integers(1, 100, size=(3, 4)) # random 2d with range
 # Random seed =====>
 
 ran = np.random.default_rng(30)
-print(ran.integers(1,100, size=5))
+# print(ran.integers(1,100, size=5))
 
 users = np.array([
     "user1", "user2", "user3", "user4", "user5",
@@ -172,7 +172,7 @@ users = np.array([
 
 rang = np.random.default_rng(42)
 selector = rang.choice(users,size=5,replace=False )
-print(selector)
+# print(selector)
 # - choice() → Randomly select 
 # - size=5 → 5 user।
 # - replace=False → same user again dont select   -> if true its come repeated 
