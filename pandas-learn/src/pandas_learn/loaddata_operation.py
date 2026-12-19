@@ -87,7 +87,24 @@ def main() -> None:
 
     result = df.loc[df["price"] >1000]
 
-    print(result)
+    # print(df.head()) #// top 5 value 
+    # print(df.tail()) #// last 5 value 
+    # print(df.sample())#  // random value 
+    # print(df.info()) #// show information 
+    # print(df.describe())# // discribe the full values 
+    # print (df.nunique( ))#  # show what is what value check duplication 
+
+    # print(result)
+
+    # ----------------------------------------------------------------------------------------------------
+
+
+
+
+    
+
+
+
  
 
 
