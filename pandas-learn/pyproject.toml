@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.15"
 dependencies = [
+    "numpy>=2.5.5",
     "pandas>=3.1.2",
     "requests>=2.34.2",
 ]
@@ -16,7 +17,7 @@ dependencies = [
 pandas-learn = "pandas_learn:main"
 panda = "pandas_learn.introPanda:main"
 data = "pandas_learn.loaddata_operation:main"
-clene ="pandas_learn.clene_data.py:main"
+clean = "pandas_learn.clean_data:main"
 
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]
