@@ -29,8 +29,10 @@ def main () -> None:
         linestyle="-.",
         linewidth=2,
         )
-    plt.plot(year,revenue_non_oscar,"-y")
-    plt.title("This in movie data ")
-    plt.xlabel("Year")
-    plt.ylabel("revinue")
-    plt.show()
+    plt.plot(year,revenue_non_oscar)  # This is main plot 
+    plt.title("This in movie data ")  # this is title of the chart 
+    plt.xlabel("Year")                # show x label
+    plt.ylabel("revenue")             # show y label 
+    plt.legend()
+    plt.grid(True)                  # show the line 
+    plt.show()                        # This is show data
